@@ -27,7 +27,8 @@ if media >= 6:
     resultado = "Aprovado!"
 elif media >= 5:
     resultado = "de Recupereção"
-else: "Reprovado"
+else: 
+    resultado = "Reprovado"
 
 print("O Aluno de Nome: ", nome)
 print("Com Média de: ", media)
